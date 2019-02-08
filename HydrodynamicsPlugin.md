@@ -1,7 +1,5 @@
- # HydrodynamicsPlugin
-
- A Gazebo model plugin to manage buoyancy and hydrodynamic force
- calculations for a buoyant object.
+A Gazebo model plugin to manage buoyancy and hydrodynamic force
+calculations for a buoyant object.
 
 ## Usage
 

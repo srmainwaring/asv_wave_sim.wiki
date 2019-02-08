@@ -1,5 +1,3 @@
-# WavefieldModelPlugin
-
 A Gazebo model plugin to simulate water waves.
 
 ## Usage

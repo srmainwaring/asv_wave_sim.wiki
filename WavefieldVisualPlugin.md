@@ -1,5 +1,3 @@
-# WavefieldVisualPlugin
-
 A Gazebo visual plugin to synchronise and control a vertex shader rendering Gerstner waves.
 
 ## Usage
