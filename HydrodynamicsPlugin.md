@@ -75,7 +75,7 @@ Add the SDF for the plugin to the `<model>` element of your model.
   Quadratic damping coefficient for angular motion.
 
 9. `<cPDrag1>` (`double`, default: `1.0E+2`) \
-  Linear coecoefficientff for positive pressure drag.
+  Linear coefficient for positive pressure drag.
 
 10. `<cPDrag2>` (`double`, default: `1.0E+2`) \
   Quadratic coefficient for positive pressure drag.
@@ -84,7 +84,7 @@ Add the SDF for the plugin to the `<model>` element of your model.
   Exponential coefficient for positive pressure drag.
 
 12. `<cSDrag1>` (`double`, default: `1.0E+2`) \
-  Linear coecoefficientff for negative pressure drag.
+  Linear coefficient for negative pressure drag.
 
 13. `<cSDrag2>` (`double`, default: `1.0E+2`) \
   Quadratic coefficient for negative pressure drag.
