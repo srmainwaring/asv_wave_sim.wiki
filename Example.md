@@ -1,7 +1,7 @@
 To run the example:
 
 ```bash
-roslaunch asv_wave_gazebo ocean_world.launch verbose:=true
+roslaunch asv_wave_sim_gazebo ocean_world.launch verbose:=true
 ```
 You should see an ocean world. To enable waves either edit the `WavefieldModelPlugin` parameters in the `ocean_waves/model.sdf`, or use the command line tool:
 
